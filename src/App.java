@@ -19,7 +19,13 @@ import java.util.Optional;
  * It is styled using a modern, slate-dark responsive GUI.
  * </p>
  * 
- * @author Group 6
+ * @author Haruna Abdullahi Saleh (CIS/STE/23/1059)
+ * @author Mustapha Usman Musa (CIS/STE/23/1057)
+ * @author Muhammad Adam Abdullahi (CIS/STE/23/1061)
+ * @author Usman Sahalu (CIS/STE/23/1064)
+ * @author Ishaq Salisu (CIS/STE/23/1062)
+ * @author Ibrahim Musa Dangaladima (CIS/STE/23/1065)
+ * @author Aisha Abubakar (CIS/STE/23/1060)
  * @version 1.0
  */
 public class App extends Application {

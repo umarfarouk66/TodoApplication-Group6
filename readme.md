@@ -13,14 +13,13 @@ Please update this table with your respective names and registration numbers bef
 
 | S/N | Name                        | Registration Number   |
 |-----|-----------------------------|-----------------------|
-| 1   | [Group Member 1 Name]       | [Reg Number 1]        |
-| 2   | [Group Member 2 Name]       | [Reg Number 2]        |
-| 3   | [Group Member 3 Name]       | [Reg Number 3]        |
-| 4   | [Group Member 4 Name]       | [Reg Number 4]        |
-| 5   | [Group Member 5 Name]       | [Reg Number 5]        |
-| 6   | [Group Member 6 Name]       | [Reg Number 6]        |
-| 7   | [Group Member 7 Name]       | [Reg Number 7]        |
-| 8   | [Group Member 8 Name]       | [Reg Number 8]        |
+| 1   | Haruna Abdullahi Saleh      | CIS/STE/23/1059       |
+| 2   | Mustapha Usman Musa         | CIS/STE/23/1057       |
+| 3   | Muhammad Adam Abdullahi     | CIS/STE/23/1061       |
+| 4   | Usman Sahalu                | CIS/STE/23/1064       |
+| 5   | Ishaq Salisu                | CIS/STE/23/1062       |
+| 6   | Ibrahim Musa Dangaladima    | CIS/STE/23/1065       |
+| 7   | Aisha Abubakar              | CIS/STE/23/1060       |
 
 ---
 
